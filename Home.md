@@ -9,4 +9,3 @@ Welcome to the Petsy wiki!
 + [Sample State](sample-state)
 + [Frontend routes and components](frontend-routes)
 + [Backend routes](backend-routes)
-+ [Michael's Fullstack](backend-routes)
