@@ -7,9 +7,9 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/user/:user_id` - returns individual user account information
++ `GET /api/user/:id` - returns individual user account information
 + `POST /api/users` - sign up
-+ `PATCH /api/user/:user_id` - edit user's account information
++ `PATCH /api/user/:id` - edit user's account information
 
 ### `session`
 + `POST /api/session` - log in
@@ -17,7 +17,7 @@
 
 ### `products`
 + `GET /api/products` - return information about all products
-+ `GET /api/products/:product_id` - returns information about a particular product
++ `GET /api/products/:id` - returns information about a particular product
 
 ### `shopping cart`
 + `GET /api/user/:user_id/cart` - returns information about a particular user's cart
